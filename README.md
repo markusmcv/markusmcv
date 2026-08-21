@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou o Markus Vieira — @markusmcv
+#Opa eae, blz? Me chamo Markus.Seja bem-vindo ao meu cantinho aqui no GitHub. Sinta-se em casa para olhar o código, fuçar em tudo e, se achar alguma #coisa que dá para melhorar, me dá um toque.Valeu pela visita!
 
 <div align="center">
 
@@ -8,28 +8,27 @@
 
 ---
 
-## 🧠 Sobre mim
+## Sobre mim
 
-Sou **Matemático Bacharel** com pós-graduação em Tópicos de Matemática e mestrado em andamento em **Matemática Pura**. Minha trajetória une o rigor formal da matemática com a criatividade da ciência de dados e inteligência artificial.
+Sou **Matemático Bacharel** com passagem em pós-graduação  e mestrado em **Matemática Pura**. Minha trajetória na área de tecnologia, principalmente em DS e IA, está sendo repleta de dificuldades e obstáculos, mas eu vou continuar persistindo nesse caminho por mais que seja difícil eu sei que vale a pena. 
 
-Aqui você vai encontrar exercícios, projetos e experimentos nas fronteiras entre **matemática**, **programação** e **IA**.
+Aqui você vai encontrar de projetos e exercícios que eu considero interessantes.
 
-> *"A matemática é a linguagem com a qual Deus escreveu o universo."* — Galileu
-
+> *"Ninguém vai bater tão forte quanto a vida. Mas não se trata de quão forte você bate, e sim de quanto você aguenta apanhar e continuar seguindo em frente"* - Rocky
 ---
 
 ## 🗺️ Como navegar por este perfil
 
 | 📁 Repositório | 📌 O que você vai encontrar |
 |---|---|
-| [🏋️ exercises](https://github.com/markusmcv/exercises) | Exercícios organizados por área, tema e dificuldade |
-| [🔬 projects](https://github.com/markusmcv/projects) | Projetos completos de DS e IA |
-| [📊 kaggle](https://github.com/markusmcv/kaggle) | Competições e notebooks do Kaggle |
-| [🛠️ utils](https://github.com/markusmcv/utils) | Scripts e utilitários reutilizáveis |
+| [ exercises](https://github.com/markusmcv/exercises) | Exercícios organizados por área, tema e dificuldade |
+| [ projects](https://github.com/markusmcv/projects) | Projetos completos de DS e IA, explorando e unindo as mais diversas técnicas de ML e DL |
+| [ kaggle](https://github.com/markusmcv/kaggle) | Projetos de DataSets do Kaggle, podendo ser competições ou mesmo projetos próprios |
+| [ utils](https://github.com/markusmcv/utils) | Scripts e utilitários reutilizáveis |
 
 ---
 
-## 🛠️ Stack & Tecnologias
+## Stack & Tecnologias
 
 <div align="center">
 
@@ -48,7 +47,7 @@ Aqui você vai encontrar exercícios, projetos e experimentos nas fronteiras ent
 
 ---
 
-## 📊 Estatísticas GitHub
+## Estatísticas GitHub
 
 <div align="center">
 
@@ -75,7 +74,7 @@ Aqui você vai encontrar exercícios, projetos e experimentos nas fronteiras ent
 
 ---
 
-## 📈 Atividade
+## Atividade
 
 <div align="center">
 
@@ -85,21 +84,21 @@ Aqui você vai encontrar exercícios, projetos e experimentos nas fronteiras ent
 
 ---
 
-## 🎯 Foco atual
+## Foco atual
 
 ```python
 markus = {
     "formação":     "Matemático Bacharel | Mestrando em Matemática Pura",
-    "foco_2025":    ["Machine Learning", "Deep Learning", "NLP", "IA Generativa"],
-    "estudando":    ["PyTorch", "Transformers", "LangChain", "SQL Avançado"],
-    "objetivo":     "Unir rigor matemático com aplicações reais de IA",
-    "filosofia":    "Entender profundamente antes de aplicar"
+    "foco_2026":    ["Machine Learning", "Deep Learning", "NLP", "IA Generativa"],
+    "estudando":    ["SQL","Python","Pandas","NumPy","Scikit-learn"],
+    "objetivo":     "Desenvolver ",
+    "Lema de Vida":  "A flor tem que ser de cerejeira e o homem tem que ser EU."  
 }
 ```
 
 ---
 
-## 📫 Contato
+### Contato
 
 <div align="center">
 
@@ -115,6 +114,6 @@ markus = {
 
 ![Profile Views](https://komarev.com/ghpvc/?username=markusmcv&color=2E9EF7&style=flat-square&label=Visitas+ao+perfil)
 
-*Obrigado por visitar! Explore os repositórios e sinta-se à vontade para interagir* 🚀
+*Obrigado por visitar! Explore os repositórios e sinta-se à vontade para interagir* 
 
 </div>
