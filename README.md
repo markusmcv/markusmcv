@@ -1,8 +1,8 @@
-#Opa eae, blz? Me chamo Markus.Seja bem-vindo ao meu cantinho aqui no GitHub. Sinta-se em casa para olhar o código, fuçar em tudo e, se achar alguma #coisa que dá para melhorar, me dá um toque.Valeu pela visita!
+# Opa eae, blz? Me chamo Markus.Seja bem-vindo ao meu cantinho aqui no GitHub. Sinta-se em casa para olhar o código, fuçar em tudo e, se # achar alguma coisa que dá para melhorar, me dá um toque.Valeu pela visita!
 
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2E9EF7&center=true&vWidth=435&lines=Matemático+%7C+Data+Scientist;Apaixonado+por+IA+e+Padrões;Python+%7C+SQL+%7C+Machine+Learning;Sempre+aprendendo%2C+sempre+construindo)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=1000&size=22&pause=1000&color=2E9EF7&center=true&vWidth=435&lines=Oi+seja+bem-vindo+!+Que+bom+ter+você+por+aqui;Matemático+%7C+Data+Scientist;;Python+%7C+SQL+%7C+Machine+Learning;Dá+uma+olhada+nos+meus+códigos+e+sinta-se+em+casa+para+conversar!;Um+Homem+comum+%7C+tentando+levar+uma+vida+equilibrada.)
 
 </div>
 
