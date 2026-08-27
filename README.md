@@ -2,7 +2,7 @@ Opa eae, blz? Me chamo Markus.Seja bem-vindo ao meu cantinho aqui no GitHub. Sin
 
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=1000&size=22&pause=1000&color=2E9EF7&center=true&vWidth=1000&lines=Oi+seja+bem-vindo+!+Que+bom+ter+você+por+aqui;Matemático+%7C+Data+Scientist;;Python+%7C+SQL+%7C+Machine+Learning;Dá+uma+olhada+nos+meus+códigos+e+sinta-se+em+casa+para+conversar!;Um+Homem+comum+%7C+tentando+levar+uma+vida+equilibrada.)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=1000&size=18&pause=1000&color=2E9EF7&center=true&vWidth=1000&width=1000&lines=Oi+seja+bem-vindo+!+Que+bom+ter+você+por+aqui;Matemático+%7C+Data+Scientist;;Python+%7C+SQL+%7C+Machine+Learning;Dá+uma+olhada+nos+meus+códigos+e+sinta-se+em+casa+para+conversar!;Um+Homem+comum+tentando+levar+uma+vida+equilibrada.)
 
 </div>
 
