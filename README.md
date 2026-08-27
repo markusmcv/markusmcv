@@ -2,7 +2,7 @@ Opa eae, blz? Me chamo Markus. Seja bem-vindo ao meu cantinho aqui no GitHub. Si
 
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=1000&size=18&pause=1000&color=2E9EF7&center=true&vWidth=1000&width=1000&lines=Oi+seja+bem-vindo.+Que+bom+ter+você+por+aqui;Dá+uma+olhada+nos+meus+códigos+e+sinta-se+em+casa+para+conversar.;Um+Homem+comum+tentando+levar+uma+vida+equilibrada.;Tudo+o+que+temos+de+decidir+é+o+que+fazer+com+o+tempo+que+nos+é+dado.;O+medo+é+uma+escolha.+A+coragem+também+é.)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=1000&size=18&pause=1000&color=2E9EF7&center=true&vWidth=1000&width=1000&lines=Oi+seja+bem-vindo.+Que+bom+ter+você+por+aqui;Dá+uma+olhada+nos+meus+códigos+e+sinta-se+em+casa+para+conversar.;Um+Homem+comum+tentando+levar+uma+vida+equilibrada.;Tudo+o+que+temos+de+decidir+é+o+que+fazer+com+o+tempo+que+nos+é+dado.;O+medo+é+uma+escolha.+A+coragem+também+é.;Com+grandes+poderes+vêm+grandes+responsabilidades.;Se+você+só+fizer+o+que+consegue+fazer,+nunca+será+mais+do+que+você+é+hoje.)
 
 </div>
 
